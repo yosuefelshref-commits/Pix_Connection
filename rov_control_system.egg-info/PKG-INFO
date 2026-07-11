@@ -1,0 +1,11 @@
+Metadata-Version: 2.4
+Name: rov-control-system
+Version: 1.0.0
+Summary: Object-Oriented ROV Control and Telemetry System via MAVLink
+Author: Yossef Khaled Elsherif
+Classifier: Programming Language :: Python :: 3
+Classifier: Operating System :: POSIX :: Linux
+Requires-Python: >=3.10
+Description-Content-Type: text/markdown
+Requires-Dist: pymavlink>=2.4.0
+Requires-Dist: pygame>=2.0.0

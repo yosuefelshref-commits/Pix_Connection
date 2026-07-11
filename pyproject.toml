@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=61.0.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rov-control-system"
+version = "1.0.0"
+description = "Object-Oriented ROV Control and Telemetry System via MAVLink"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [
+    { name = "Yossef Khaled Elsherif" }
+]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Operating System :: POSIX :: Linux",
+]
+dependencies = [
+    "pymavlink>=2.4.0",
+    "pygame>=2.0.0",
+]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["scripts*"]

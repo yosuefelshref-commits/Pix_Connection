@@ -1,0 +1,10 @@
+pyproject.toml
+rov_control_system.egg-info/PKG-INFO
+rov_control_system.egg-info/SOURCES.txt
+rov_control_system.egg-info/dependency_links.txt
+rov_control_system.egg-info/requires.txt
+rov_control_system.egg-info/top_level.txt
+scripts/connection.py
+scripts/control.py
+scripts/main.py
+scripts/telemetry.py
